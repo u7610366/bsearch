@@ -52,3 +52,4 @@ out=$(./bsearch "		" 2>/dev/null) #タブ
 err=$(./bsearch "NonExistentTitle" 2>&1 >/dev/null)
 [ "$?" = 1 ]     || ng "$LINENO"
 [ -n "${err}" ]  || ng "$LINENO"
+exit "$res"
