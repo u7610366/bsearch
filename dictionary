@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2025 Ryuichi Ueda (robosys2025)
 # SPDX-FileCopyrightText: 2026 Kazuki Nakatomi
-# SPDX-License-Identifier: BSD-3-Clause
+# SPDX-License-Identifier: CC-BY-SA-4.0
 
-# Based on "ロボットシステム学 2025" by Ryuichi Ueda (Chiba Institute of Technology),
-# licensed under CC BY-SA 4.0. Modified by Kazuki Nakatomi in 2026.
+# Based on "ロボットシステム学 2025" by Ryuichi Ueda (Chiba Institute of Technology):
+# https://github.com/ryuichiueda/slides_marp/tree/master/robosys2025
+# Licensed under CC BY-SA 4.0. Modified by Kazuki Nakatomi in 2026.
 
 import re
 from itertools import islice

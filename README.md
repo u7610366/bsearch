@@ -15,6 +15,7 @@
 
 ```bash
 $ git clone https://github.com/u7610366/BibleDictionary
+$ cd BibleDictionary
 ```
 
 を実行してダウンロードします。
