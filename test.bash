@@ -16,12 +16,16 @@ res=0
 
 ### NORMAL INPUT ###
 out=$(./bsearch "Genesis")
-[ "$?" = 0 ]      || ng "$LINENO"
-[ -n "${out}" ]   || ng "$LINENO"
+[ "$?" = 0 ]                                               || ng "$LINENO"
+[ "$(printf '%s\n' "${out}" | sed -n '1p')" = "In the beginning God created the heavens and the earth." ] || ng "$LINENO"
+[ "$(printf '%s\n' "${out}" | wc -l)" -eq 1533 ]           || ng "$LINENO"
+printf '%s\n' "${out}" | grep -qE '\[[0-9]+:[0-9]+\]|^###' && ng "$LINENO"
 
 out=$(./bsearch "Revelation of John")
-[ "$?" = 0 ]      || ng "$LINENO"
-[ -n "${out}" ]   || ng "$LINENO"
+[ "$?" = 0 ]                                               || ng "$LINENO"
+[ "$(printf '%s\n' "${out}" | sed -n '1p')" = "This is the revelation of Jesus Christ, which God gave Him to show His servants what must soon come to pass. He made it known by sending His angel to His servant John," ] || ng "$LINENO"
+[ "$(printf '%s\n' "${out}" | wc -l)" -eq 404 ]            || ng "$LINENO"
+printf '%s\n' "${out}" | grep -qE '\[[0-9]+:[0-9]+\]|^###' && ng "$LINENO"
 
 ### NO / EMPTY / WHITESPACE INPUT ###
 out=$(./bsearch 2>/dev/null)
@@ -32,11 +36,11 @@ out=$(./bsearch "" 2>/dev/null)
 [ "$?" = 1 ]      || ng "$LINENO"
 [ "${out}" = "" ] || ng "$LINENO"
 
-out=$(./bsearch "   " 2>/dev/null) #半角
+out=$(./bsearch "   " 2>/dev/null) #半角のとき
 [ "$?" = 1 ]      || ng "$LINENO"
 [ "${out}" = "" ] || ng "$LINENO"
 
-out=$(./bsearch "   " 2>/dev/null) #全角
+out=$(./bsearch "   " 2>/dev/null) #全角のとき
 [ "$?" = 1 ]      || ng "$LINENO"
 [ "${out}" = "" ] || ng "$LINENO"
 
@@ -45,6 +49,6 @@ out=$(./bsearch "		" 2>/dev/null) #タブ
 [ "${out}" = "" ] || ng "$LINENO"
 
 ### STRANGE / NOT FOUND INPUT ###
-out=$(./bsearch "NonExistentTitle" 2>/dev/null)
-[ "$?" = 1 ]      || ng "$LINENO"
-[ "${out}" = "" ] || ng "$LINENO"exit $res
+err=$(./bsearch "NonExistentTitle" 2>&1 >/dev/null)
+[ "$?" = 1 ]     || ng "$LINENO"
+[ -n "${err}" ]  || ng "$LINENO"
