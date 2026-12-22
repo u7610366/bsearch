@@ -14,8 +14,8 @@
 インストールするフォルダのディレクトリに移動し
 
 ```bash
-$ git clone https://github.com/u7610366/BibleDictionary
-$ cd BibleDictionary
+$ git clone https://github.com/u7610366/bsearch
+$ cd bsearch
 ```
 
 を実行してダウンロードします。
