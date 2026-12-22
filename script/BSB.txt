@@ -1,6 +1,6 @@
 # This file is part of https://github.com/scrollmapper/bible_databases.
 # Copyright (c) 2026 Kazuki Nakatomi
-# Licensed under the 3-Clause BSD License. See the LICENSE file for details.
+# Licensed under the MIT License. See the LICENSE file for details.
 
 ### Genesis
 
