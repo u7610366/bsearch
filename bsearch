@@ -44,7 +44,7 @@ def extract_section(file_path, target_title):
 
     #例題エラー処理
     except FileNotFoundError:
-          print(f"エラー: スクリプトファイルが見つかりません -> {file_path}", file=sys.stderr)
+          print(f"エラー: データファイルが見つかりません -> {file_path}", file=sys.stderr)
           sys.exit(1)
 
 def main():
