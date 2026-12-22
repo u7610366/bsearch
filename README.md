@@ -28,11 +28,11 @@ $ cd bsearch
 
 - 例:
 ```bash
-$ ./dictionary "III John"
+$ ./bsearch "III John"
 ```
 
 ```bash
-$ echo "III John" | ./dictionary
+$ echo "III John" | ./bsearch
 ```
 
 ## 収録書籍(全66巻)
