@@ -124,5 +124,5 @@ $ echo "III John" | ./bsearch
 - 照合資料は、[OpenBible.info Labs](https://www.openbible.info/labs/cross-references/) から引用しています。
 - 以下の点において、上田隆一氏（千葉工業大学）の [ロボットシステム学 2025](https://github.com/ryuichiueda/slides_marp/tree/master/robosys2025)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）を利用・参考にしています。
   - そのまま利用: `.github/workflows/test.yml`
-  - 改変して利用: `test.bash`, `dictionary`
+  - 改変して利用: `test.bash`, `bsearch`
   - 参考: プログラムの構成やテスト手法などの設計において参考にしています。
