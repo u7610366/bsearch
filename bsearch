@@ -8,7 +8,7 @@
 # Licensed under CC BY-SA 4.0. Modified by Kazuki Nakatomi in 2026.
 
 import re
-from itertools import islice
+#from itertools import islice
 from pathlib import Path
 import sys
 
@@ -51,7 +51,7 @@ def main():
     #スクリプトの位置を起点にしてテキストファイルのパスを構築
     script_dir = Path(__file__).resolve().parent
     file_path = script_dir / 'script' / 'BSB.txt'
-    help_path = script_dir/'script'/'help'
+    #help_path = script_dir/'script'/'help'
 
     #エラー用変数
     has_input = False
@@ -61,8 +61,8 @@ def main():
         print("エラー: 書籍名を引数で指定してください。", file=sys.stderr)
         sys.exit(1)
 
-    else:
-        sources = sys.stdin
+    #else:
+        #sources = sys.stdin
 
     for arg in sys.argv[1:]:
         query = arg.strip()
