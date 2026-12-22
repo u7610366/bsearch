@@ -1,5 +1,5 @@
-# BibleDictionary
-![test](https://github.com/u7610366/BibleDictionary/actions/workflows/test.yml/badge.svg)
+# bsearch
+![test](https://github.com/u7610366/bsearch/actions/workflows/test.yml/badge.svg)
 
 聖書検索プログラム
 
