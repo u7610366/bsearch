@@ -115,14 +115,14 @@ $ echo "III John" | ./dictionary
 - このソフトウェアパッケージは、3条項BSDライセンスの下、再頒布および使用が許可されます。詳細は [LICENSE](LICENSE) ファイルを参照してください。
   - © 2026 Kazuki Nakatomi
 - 以下のファイル・データについては、それぞれの元ライセンスが適用されます。
-  - **CC BY-SA 4.0**: 上田隆一先生（千葉工業大学）の「ロボットシステム学 2025」からそのまま利用しているファイル（`.github/workflows/test.yml`）および改変して利用しているファイル（`test.bash`, `dictionary`）
+  - **CC BY-SA 4.0**: 上田隆一氏（千葉工業大学）の「ロボットシステム学 2025」からそのまま利用しているファイル（`.github/workflows/test.yml`）および改変して利用しているファイル（`test.bash`, `dictionary`）
   - **MIT License**: [scrollmapper/bible_databases](https://github.com/scrollmapper/bible_databases) に由来するデータベース構造・ソースファイル
   - **出典元条件に従う（パブリックドメイン由来中心・Topical Bible / Twitter Bible Search データ含む）**: [OpenBible.info Labs](https://www.openbible.info/labs/cross-references/) の照合データ
 
 ## クレジット及び謝辞
 - データベース構造とソースファイルは、[scrollmapper/bible_databases](https://github.com/scrollmapper/bible_databases)（MIT License）から引用しています。
 - 照合資料は、[OpenBible.info Labs](https://www.openbible.info/labs/cross-references/) から引用しています。
-- 以下の点において、上田隆一先生（千葉工業大学）の [ロボットシステム学 2025](https://github.com/ryuichiueda/slides_marp/tree/master/robosys2025)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）を利用・参考にしています。
+- 以下の点において、上田隆一氏（千葉工業大学）の [ロボットシステム学 2025](https://github.com/ryuichiueda/slides_marp/tree/master/robosys2025)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）を利用・参考にしています。
   - そのまま利用: `.github/workflows/test.yml`
   - 改変して利用: `test.bash`, `dictionary`
   - 参考: プログラムの構成やテスト手法などの設計において参考にしています。
