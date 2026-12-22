@@ -40,7 +40,7 @@ out=$(./bsearch "   " 2>/dev/null) #半角のとき
 [ "$?" = 1 ]      || ng "$LINENO"
 [ "${out}" = "" ] || ng "$LINENO"
 
-out=$(./bsearch "   " 2>/dev/null) #全角のとき
+out=$(./bsearch "　　　" 2>/dev/null) #全角のとき
 [ "$?" = 1 ]      || ng "$LINENO"
 [ "${out}" = "" ] || ng "$LINENO"
 
