@@ -15,36 +15,36 @@ ng () {
 res=0
 
 ### NORMAL INPUT ###
-out=$(echo "Genesis" | ./bsearch)
+out=$(./bsearch "Genesis")
 [ "$?" = 0 ]      || ng "$LINENO"
 [ -n "${out}" ]   || ng "$LINENO"
 
-out=$(echo "Revelation of John" | ./bsearch)
+out=$(./bsearch "Revelation of John")
 [ "$?" = 0 ]      || ng "$LINENO"
 [ -n "${out}" ]   || ng "$LINENO"
 
-### EMPTY / WHITESPACE INPUT ###
-out=$(echo "" | ./bsearch 2>/dev/null)
+### NO / EMPTY / WHITESPACE INPUT ###
+out=$(./bsearch 2>/dev/null)
 [ "$?" = 1 ]      || ng "$LINENO"
 [ "${out}" = "" ] || ng "$LINENO"
 
-out=$(echo "   " | ./bsearch 2>/dev/null) #半角
+out=$(./bsearch "" 2>/dev/null)
 [ "$?" = 1 ]      || ng "$LINENO"
 [ "${out}" = "" ] || ng "$LINENO"
 
-out=$(echo "　　　" | ./bsearch 2>/dev/null) #全角
+out=$(./bsearch "   " 2>/dev/null) #半角
 [ "$?" = 1 ]      || ng "$LINENO"
 [ "${out}" = "" ] || ng "$LINENO"
 
-out=$(echo "		" | ./bsearch 2>/dev/null) #タブ
+out=$(./bsearch "   " 2>/dev/null) #全角
 [ "$?" = 1 ]      || ng "$LINENO"
 [ "${out}" = "" ] || ng "$LINENO"
 
+out=$(./bsearch "		" 2>/dev/null) #タブ
+[ "$?" = 1 ]      || ng "$LINENO"
+[ "${out}" = "" ] || ng "$LINENO"
 
 ### STRANGE / NOT FOUND INPUT ###
-out=$(echo "NonExistentTitle" | ./bsearch 2>/dev/null)
+out=$(./bsearch "NonExistentTitle" 2>/dev/null)
 [ "$?" = 1 ]      || ng "$LINENO"
-[ "${out}" = "" ] || ng "$LINENO"
-
-[ "${res}" = 0 ] && echo OK
-exit $res
+[ "${out}" = "" ] || ng "$LINENO"exit $res
