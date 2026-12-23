@@ -41,7 +41,7 @@ def extract_section(file_path, target_title):
 
         return ''.join(extracted_lines)
 
-    #例題エラー処理
+    #例外エラー処理
     except FileNotFoundError:
           print(f"エラー: データファイルが見つかりません -> {file_path}", file=sys.stderr)
           sys.exit(1)
